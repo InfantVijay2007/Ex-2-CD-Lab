@@ -1,5 +1,7 @@
 # Ex-2-GENERATION OF LEXICAL TOKENS LEX FLEX TOOL
 # AIM
+# Reg No: 212225240052
+# Name: INFANT VIJAY A
 ## To write a lex program to implement lexical analyzer to recognize a few patterns.
 # ALGORITHM
 
